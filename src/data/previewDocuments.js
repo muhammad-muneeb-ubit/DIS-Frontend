@@ -1,0 +1,63 @@
+export const previewDocuments = [
+  {
+    documentId: 'preview-invoice',
+    fileName: 'Q4-Office-Supplies.pdf',
+    fileType: 'pdf',
+    fileSize: 1843200,
+    documentCategory: 'invoice',
+    classificationConfidence: 0.98,
+    classificationReason:
+      'The document contains a vendor, line items, and a total amount due.',
+    processingStatus: 'completed',
+    uploadedAt: '2026-12-06T14:24:00.000Z',
+    processedAt: '2026-12-06T14:24:09.000Z',
+    aiOutput: {
+      summary:
+        'An invoice from Northstar Office Co. for office supplies purchased in December 2026.',
+      outputType: 'structured',
+      structuredData: {
+        invoice_number: 'NS-2026-1048',
+        vendor: 'Northstar Office Co.',
+        invoice_date: 'December 6, 2026',
+        total_amount: 1284.5,
+        currency: 'USD',
+        line_items: [
+          { item: 'Printer paper', quantity: 12, amount: 84 },
+          { item: 'Desk organizers', quantity: 8, amount: 156 },
+        ],
+      },
+    },
+  },
+  {
+    documentId: 'preview-resume',
+    fileName: 'Product-Designer-Resume.docx',
+    fileType: 'docx',
+    fileSize: 648192,
+    documentCategory: 'resume',
+    classificationConfidence: 0.95,
+    processingStatus: 'processing',
+    uploadedAt: '2026-12-07T10:12:00.000Z',
+  },
+  {
+    documentId: 'preview-contract',
+    fileName: 'Vendor-Agreement-2026.pdf',
+    fileType: 'pdf',
+    fileSize: 2981888,
+    documentCategory: 'contract',
+    classificationConfidence: 0.93,
+    processingStatus: 'completed',
+    uploadedAt: '2026-12-05T08:40:00.000Z',
+    processedAt: '2026-12-05T08:40:13.000Z',
+  },
+  {
+    documentId: 'preview-report',
+    fileName: 'Monthly-Performance.csv',
+    fileType: 'csv',
+    fileSize: 245760,
+    documentCategory: 'financial_report',
+    classificationConfidence: 0.88,
+    processingStatus: 'failed',
+    errorMessage: 'The file did not contain readable text.',
+    uploadedAt: '2026-12-04T16:05:00.000Z',
+  },
+]
